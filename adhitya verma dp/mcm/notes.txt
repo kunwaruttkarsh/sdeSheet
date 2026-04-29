@@ -1,0 +1,20 @@
+matrix chain multiplication
+
+1.mcm
+2.printing mcm
+3.boolean parenthesis
+4.min/max value of expression
+5.palindrome partitioning
+6.scrammble string
+7.egg dropping problem
+
+
+ int solve(arr, int i, int j){
+    if(i>j) return 0;
+
+    for(k=i;k<j;k++(condn)){
+        temp = solve(arr, i, k) + solve(arr, k+1, j)
+
+        ans = functn(temp)
+    }
+ }

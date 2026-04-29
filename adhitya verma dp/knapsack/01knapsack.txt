@@ -1,0 +1,9 @@
+> either full or none 
+> problems
+ 1.subset sum
+ 2.count subset sum
+ 3.equal sum partition
+ 4.minimum difference subset
+ 5.count subset with difference 
+ 6.01 knapsack
+ 7.target sum

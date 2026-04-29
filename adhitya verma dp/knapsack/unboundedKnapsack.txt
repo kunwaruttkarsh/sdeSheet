@@ -1,0 +1,5 @@
+> multiple occurences of same elementcan be used unlike 01 knapsack 
+> problems
+1. rod cutting 
+2. coin change 1
+3. coin change 2 
